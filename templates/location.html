@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Location Explorer{% endblock %}
+{% block crumb %}3D location explorer{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">Location analysis</span><h1>3D Location <span class="grad">Explorer</span></h1>
+<p>Each marker is a real listing at its real latitude and longitude. The tall bars show the average price of each ward. Drag to rotate, scroll to zoom, right-drag or two fingers to pan, and hover for details.</p></div>
+{% include "_filters.html" %}
+<div class="explorer glass neon" id="explorer" data-lazy3d="explorer">
+  <canvas id="explorer-canvas" aria-label="3D map of Airbnb listings"></canvas>
+  <div class="hud tl"><div class="seg" id="mode-seg"><button data-mode="both" class="on">Markers + bars</button><button data-mode="points">Markers</button><button data-mode="bars">Price bars</button></div></div>
+  <div class="hud tr"><div class="seg"><button id="btn-rotate" class="on">Auto-rotate</button><button id="btn-reset">Reset view</button></div></div>
+  <div class="hud bl" id="explorer-meta">Loading 3D scene…</div>
+  <div class="hud br"><b>Price category</b>
+    <span><i class="legend-dot" style="color:#00E5FF;background:#00E5FF"></i>Budget</span><span><i class="legend-dot" style="color:#6C8CFF;background:#6C8CFF"></i>Standard</span>
+    <span><i class="legend-dot" style="color:#8B5CF6;background:#8B5CF6"></i>Premium</span><span><i class="legend-dot" style="color:#FF5A5F;background:#FF5A5F"></i>Luxury</span></div>
+  <div class="tip" id="tip"></div>
+  <div class="fallback" id="fallback"><p>Your device does not support WebGL, so the interactive 3D scene is replaced by the Matplotlib map of the same data.</p><br><img id="fallback-img" alt="Geographical scatter plot of listings"></div>
+</div>
+<div class="grid g2 section">
+  <div class="glass card"><div class="card-title"><i data-lucide="gem"></i><h3>Most expensive wards</h3><span class="sub">avg price, 5+ listings</span></div><div id="top-exp"></div></div>
+  <div class="glass card"><div class="card-title"><i data-lucide="piggy-bank"></i><h3>Most affordable wards</h3><span class="sub">avg price, 5+ listings</span></div><div id="top-aff"></div></div>
+</div>
+<div class="section"><h2><i data-lucide="table-properties"></i> Neighbourhood-wise analysis</h2>
+<div class="glass card"><div class="table-wrap"><table id="neigh-table"><thead><tr><th>Ward</th><th class="num">Listings</th><th>Share</th><th class="num">Avg price</th><th class="num">Min</th><th class="num">Max</th><th class="num">Avg availability</th></tr></thead><tbody></tbody></table></div></div></div>
+<div class="section"><h2><i data-lucide="chart-no-axes-combined"></i> Location charts</h2>
+<div class="chart-grid" id="charts" data-charts="top_neighbourhoods,neighbourhood_price,geo_scatter"></div></div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Data Pipeline{% endblock %}
+{% block crumb %}Data preprocessing{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">Data preprocessing</span><h1>Data Engineering <span class="grad">Pipeline</span></h1>
+<p>How the raw Inside Airbnb file became the clean table used by the database, API and charts. Every number is read from the preprocessing run (<span class="mono">preprocessing.py</span>).</p></div>
+<div class="kpis" id="pp-kpis">
+  {% for key, label, icon in [('raw_records','Original records','file-input'),('cleaned_records','Cleaned records','file-check-2'),('duplicates_removed','Duplicates removed','copy-x'),('missing_values_handled','Missing values handled','eraser'),('outliers_handled','Outliers handled (IQR)','activity'),('inconsistent_fixed','Inconsistent values fixed','wand-sparkles')] %}
+  <div class="glass kpi tilt neon" data-kpi="{{ key }}"><div class="k-icon"><i data-lucide="{{ icon }}"></i></div><div class="k-label">{{ label }}</div><div class="k-value">–</div><div class="k-sub">&nbsp;</div></div>
+  {% endfor %}
+</div>
+<div class="section"><h2><i data-lucide="workflow"></i> Workflow</h2>{% include "_pipeline.html" %}</div>
+<div class="section"><h2><i data-lucide="list-checks"></i> Cleaning steps and reasons</h2><div class="steps" id="pp-steps"></div></div>
+<div class="section"><h2><i data-lucide="git-compare"></i> Raw versus cleaned data</h2>
+  <div class="grid g2">
+    <div class="glass card"><div class="card-title"><i data-lucide="file-warning"></i><h3>Raw (first rows)</h3><span class="sub">data/raw_airbnb.csv</span></div><div class="table-wrap" style="max-height:340px"><table id="raw-table"></table></div></div>
+    <div class="glass card"><div class="card-title"><i data-lucide="file-check"></i><h3>Cleaned (same listings)</h3><span class="sub">data/cleaned_airbnb.csv</span></div><div class="table-wrap" style="max-height:340px"><table id="clean-table"></table></div></div>
+  </div></div>
+<div class="section grid g2">
+  <div class="glass card"><div class="card-title"><i data-lucide="circle-help"></i><h3>Missing values (before → after)</h3></div><div class="table-wrap"><table id="missing-table"><thead><tr><th>Column</th><th class="num">Missing before</th><th class="num">Treatment</th></tr></thead><tbody></tbody></table></div></div>
+  <div class="glass card"><div class="card-title"><i data-lucide="activity"></i><h3>Outlier handling (IQR method)</h3></div><div id="iqr-box" class="prose"></div></div>
+</div>
+<div class="section grid g2">
+  <div class="glass card"><div class="card-title"><i data-lucide="binary"></i><h3>Encoding</h3></div><div class="prose" id="enc-text"></div><div class="chips" id="enc-chips" style="margin-top:12px"></div></div>
+  <div class="glass card"><div class="card-title"><i data-lucide="triangle-alert"></i><h3>Dataset limitations</h3></div><div class="prose"><ul id="limits"></ul></div></div>
+</div>
+{% endblock %}

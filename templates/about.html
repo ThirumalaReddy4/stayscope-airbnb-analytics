@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}About Project{% endblock %}
+{% block crumb %}About the project{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">About project</span><h1>About <span class="grad">StayScope</span></h1>
+<p>Airbnb Data Analysis, a Foundations of Data Engineering mini project.</p></div>
+<div class="grid g2">
+  <div class="glass card prose"><div class="card-title"><i data-lucide="target"></i><h3>Objectives</h3></div><ul>
+    <li>Analyse Airbnb listings by price, location, room type, property type, availability and reviews.</li>
+    <li>Show the complete data engineering lifecycle from raw CSV to a deployed web application.</li>
+    <li>Store cleaned data in SQLite and answer questions with SQL.</li>
+    <li>Present results through Matplotlib and Seaborn charts inside an interactive website.</li></ul></div>
+  <div class="glass card prose"><div class="card-title"><i data-lucide="route"></i><h3>Methodology</h3></div><ul>
+    <li><b>Collect:</b> Inside Airbnb listings file (raw CSV).</li>
+    <li><b>Clean:</b> Pandas and NumPy handle missing values, duplicates, text and price formats, and IQR outliers.</li>
+    <li><b>Encode:</b> one-hot encoding of room type, property group, price and availability categories.</li>
+    <li><b>Store and query:</b> SQLite with parameterised queries.</li>
+    <li><b>Serve and show:</b> Flask API, Matplotlib and Seaborn charts, Three.js interface.</li></ul></div>
+</div>
+<div class="section"><h2><i data-lucide="layers"></i> Technology stack</h2>
+  <div class="chips">{% for t in ['Python 3','Flask','Pandas','NumPy','Matplotlib','Seaborn','SQLite','HTML5','CSS3','JavaScript','Three.js','GSAP','Lucide Icons','Gunicorn','Render','Git and GitHub'] %}<span class="chip hl">{{ t }}</span>{% endfor %}</div></div>
+<div class="grid g2 section">
+  <div class="glass card prose"><div class="card-title"><i data-lucide="database"></i><h3>Dataset source</h3></div>
+    <p><b>Inside Airbnb – Detailed listings</b> (<span class="mono">listings.csv</span>), licensed CC BY 4.0.</p>
+    <p>Download page: <a href="https://insideairbnb.com/get-the-data/" target="_blank" rel="noopener">insideairbnb.com/get-the-data</a>. The file used here contains {{ meta.raw_records or '–' }} listings and {{ meta.raw_columns or '–' }} columns, scraped on 16 September 2026, located in Albany, New York.</p>
+    <p>Limitation: the source has no neighbourhood groups, so the 15 city wards are used as the neighbourhood level.</p></div>
+  <div class="glass card prose"><div class="card-title"><i data-lucide="lightbulb"></i><h3>Key findings (calculated from the data)</h3></div><ul id="findings"><li>Loading…</li></ul></div>
+</div>
+<div class="glass card prose section"><div class="card-title"><i data-lucide="flag"></i><h3>Conclusion</h3></div>
+  <p>StayScope shows how a raw public dataset can be cleaned, stored, queried and visualised in one connected system. The pipeline keeps expensive listings instead of deleting them, flags outliers with the IQR rule, and uses SQL and charts to compare prices, locations, room types and availability. The findings above are calculated from the database each time the page loads, so they always match the data.</p></div>
+<div class="section"><h2><i data-lucide="users"></i> Team</h2>
+  <div class="grid g4">{% for m in team %}<div class="glass card team-card tilt"><div class="avatar">{{ loop.index }}</div><h3>{{ m.name }}</h3><p style="color:var(--muted)">{{ m.role }}</p><p class="mono" style="color:var(--muted);font-size:.8rem;margin-top:4px">{{ m.reg }}</p></div>{% endfor %}</div></div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}SQL Intelligence{% endblock %}
+{% block crumb %}SQL intelligence{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">SQL insights</span><h1>SQL <span class="grad">Intelligence</span></h1>
+<p>Pick a query to run it on the real SQLite database. Only predefined, read-only SELECT queries are executed by the Flask backend, and execution time is measured.</p></div>
+<div class="sql-layout">
+  <div class="glass card q-list" id="q-list" role="listbox" aria-label="Available SQL queries"></div>
+  <div>
+    <div class="glass terminal neon">
+      <div class="term-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title" id="term-title">airbnb.db — select a query</span>
+        <div class="term-actions"><button class="btn sm" id="copy-sql"><i data-lucide="copy"></i> Copy SQL</button><button class="btn sm" id="export-result"><i data-lucide="download"></i> Export results</button></div></div>
+      <pre class="code" id="sql-code" tabindex="0">-- Choose a query from the list</pre>
+      <div class="runbar"><span class="mono">sqlite&gt;</span><span class="budget" id="budget-box">budget&nbsp;$<input type="number" id="budget" value="100" min="1" aria-label="Budget in dollars"></span>
+        <button class="btn primary sm" id="run-btn"><i data-lucide="play"></i> Run query</button>
+        <span id="q-concepts"></span>
+        <span class="status" id="status"></span></div>
+      <div class="exec" id="exec"><i></i></div>
+      <div class="result"><div class="table-wrap" style="max-height:380px;margin-top:10px"><table id="sql-table"></table></div>
+        <div class="insight" id="insight" hidden></div></div>
+    </div>
+  </div>
+</div>
+<div class="section"><h2><i data-lucide="database"></i> Database schema</h2>
+  <div class="grid g2">
+    <div class="glass card"><div class="card-title"><i data-lucide="table-2"></i><h3>listings</h3><span class="sub" id="sch-n1"></span></div><p style="color:var(--muted);font-size:.88rem;margin-bottom:12px">One row per cleaned Airbnb listing. <span style="color:#f5b942">PK</span> = primary key.</p><div class="schema-cols" id="sch-listings"></div></div>
+    <div class="glass card"><div class="card-title"><i data-lucide="binary"></i><h3>listings_encoded</h3><span class="sub" id="sch-n2"></span></div><p style="color:var(--muted);font-size:.88rem;margin-bottom:12px">One-hot encoded categories, linked to listings by listing_id.</p><div class="schema-cols" id="sch-enc"></div></div>
+  </div>
+  <div class="glass card" style="margin-top:20px"><div class="card-title"><i data-lucide="file-code-2"></i><h3>schema.sql</h3><button class="btn sm" id="toggle-schema" style="margin-left:auto">Show</button></div><pre class="code" id="schema-sql" hidden></pre></div>
+</div>
+{% endblock %}

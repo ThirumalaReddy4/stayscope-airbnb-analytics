@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero" id="hero">
+  <canvas id="globe-canvas" aria-label="Interactive 3D globe with Airbnb listing locations"></canvas>
+  <div class="globe-label" id="globe-label"></div>
+  <div class="hero-copy">
+    <div class="hero-chip"><i></i><span id="chip-text">Live from SQLite · loading…</span></div>
+    <h1><span class="grad" data-split>StayScope</span></h1>
+    <p class="sub">The Future of Airbnb Data Intelligence</p>
+    <p class="tag">Explore Locations. Decode Prices. Discover Insights.</p>
+    <div class="hero-cta">
+      <a class="btn primary glow" href="/dashboard" data-magnetic data-nav><i data-lucide="rocket"></i> Explore Analytics</a>
+      <a class="btn" href="/location" data-magnetic data-nav><i data-lucide="orbit"></i> 3D Location Explorer</a>
+    </div>
+  </div>
+  <div class="live-stats" id="live-stats">
+    <div class="live-stat glass"><b data-count="total_listings">–</b><span>Listings</span></div>
+    <div class="live-stat glass"><b data-count="avg_price" data-prefix="$">–</b><span>Avg nightly price</span></div>
+    <div class="live-stat glass"><b data-count="neighbourhoods">–</b><span>City wards</span></div>
+  </div>
+  <div class="scroll-cue"><span>SCROLL</span><i></i></div>
+</section>
+
+<section class="land-section">
+  <span class="eyebrow">Project introduction</span>
+  <h2 class="reveal">From raw listings to <span class="grad">decisions</span></h2>
+  <p class="lead reveal">StayScope turns a real Inside Airbnb dataset into an interactive analytics platform. It follows the full data engineering lifecycle: collection, cleaning, encoding, database storage, SQL analysis, a Flask API, Matplotlib and Seaborn charts, and this 3D web interface.</p>
+  <div class="grid g3">
+    <div class="glass card feature tilt reveal"><i data-lucide="banknote"></i><h3>Room prices</h3><p>Compare nightly prices across room types, property types and wards, and spot affordable and expensive listings.</p></div>
+    <div class="glass card feature tilt reveal"><i data-lucide="map-pinned"></i><h3>Geographical locations</h3><p>See every listing at its real latitude and longitude in an interactive 3D scene with price-coded markers.</p></div>
+    <div class="glass card feature tilt reveal"><i data-lucide="calendar-check"></i><h3>Availability</h3><p>Understand how many days per year listings stay open and how that relates to price.</p></div>
+    <div class="glass card feature tilt reveal"><i data-lucide="star"></i><h3>Customer reviews</h3><p>Find the most reviewed properties and see how review counts relate to price and location.</p></div>
+    <div class="glass card feature tilt reveal"><i data-lucide="building-2"></i><h3>Room and property types</h3><p>Entire homes, private rooms and every property type in the data are broken down with counts, prices and availability.</p></div>
+    <div class="glass card feature tilt reveal"><i data-lucide="terminal"></i><h3>SQL intelligence</h3><p>Twelve read-only SQL queries run on the real database, with timings and plain-English insights.</p></div>
+  </div>
+</section>
+
+<section class="land-section" id="dataset">
+  <span class="eyebrow">Dataset overview</span>
+  <h2 class="reveal">Real data, <span class="grad">no simulation</span></h2>
+  <p class="lead reveal">The data comes from <a class="link" href="https://insideairbnb.com/get-the-data/" target="_blank" rel="noopener">Inside Airbnb</a> (CC BY 4.0). The raw file has {{ meta.raw_records or '–' }} listings and {{ meta.raw_columns or '–' }} columns, scraped on 16 September 2026. The listings are located in Albany, New York, identified from their coordinates and ward names.</p>
+  <div class="data-facts">
+    <div class="glass card tilt reveal"><b data-count="raw_records" data-src="pre">–</b><span>Raw records</span></div>
+    <div class="glass card tilt reveal"><b data-count="cleaned_records" data-src="pre">–</b><span>Cleaned records</span></div>
+    <div class="glass card tilt reveal"><b data-count="raw_columns" data-src="pre">–</b><span>Raw columns</span></div>
+    <div class="glass card tilt reveal"><b data-count="hosts">–</b><span>Hosts</span></div>
+    <div class="glass card tilt reveal"><b data-count="total_reviews">–</b><span>Total reviews</span></div>
+  </div>
+</section>
+
+<section class="land-section">
+  <span class="eyebrow">Project objectives</span>
+  <h2 class="reveal">What this project answers</h2>
+  <div class="grid g2">
+    <div class="glass card reveal prose"><ul>
+      <li>Which room types and property types are most common, and what do they cost?</li>
+      <li>Which neighbourhoods are the most expensive and the most affordable?</li>
+      <li>How available are listings across the year, and does availability relate to price?</li></ul></div>
+    <div class="glass card reveal prose"><ul>
+      <li>Which listings have the most customer reviews?</li>
+      <li>How can raw data be cleaned, stored in SQLite and queried with SQL?</li>
+      <li>How can Python charts and a Flask API power an interactive dashboard?</li></ul></div>
+  </div>
+</section>
+
+<section class="land-section" id="pipeline-section">
+  <span class="eyebrow">Data engineering pipeline</span>
+  <h2 class="reveal">Eight stages, <span class="grad">one flow</span></h2>
+  <p class="lead reveal">Hover over any block to see what happens at that stage and the real numbers behind it.</p>
+  {% include "_pipeline.html" %}
+</section>
+
+<section class="land-section">
+  <span class="eyebrow">Explore</span>
+  <h2 class="reveal">Jump into the platform</h2>
+  <div class="grid g4">
+    {% for key, url, label, icon in nav if key not in ('home','about') %}
+    <a class="glass card explore-tile tilt reveal" href="{{ url }}" data-nav data-magnetic><i data-lucide="{{ icon }}" style="width:1.8rem;height:1.8rem;color:var(--cyan)"></i><h3>{{ label }}</h3><span class="go">Open <i data-lucide="arrow-right"></i></span></a>
+    {% endfor %}
+    <a class="glass card explore-tile tilt reveal" href="/about" data-nav><i data-lucide="info" style="width:1.8rem;height:1.8rem;color:var(--coral)"></i><h3>About Project</h3><span class="go">Open <i data-lucide="arrow-right"></i></span></a>
+  </div>
+</section>
+{% endblock %}

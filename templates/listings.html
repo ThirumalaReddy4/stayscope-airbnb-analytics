@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Explore Listings{% endblock %}
+{% block crumb %}Explore listings{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">Explore listings</span><h1>Listing <span class="grad">Explorer</span></h1>
+<p>Search, sort, filter and export the real Airbnb listings stored in the database. Click a column heading to sort.</p></div>
+{% include "_filters.html" %}
+<div class="glass card">
+  <div class="toolbar">
+    <div class="search"><i data-lucide="search"></i><input type="search" id="q" placeholder="Search name, host, ward or property type…" aria-label="Search listings"></div>
+    <div class="field"><select id="per-page" aria-label="Rows per page"><option>10</option><option selected>15</option><option>25</option><option>50</option></select></div>
+    <button class="btn primary sm" id="export-btn"><i data-lucide="download"></i> Export CSV</button>
+  </div>
+  <div class="table-wrap"><table id="list-table"><thead><tr>
+    <th class="sortable" data-sort="listing_id">ID</th><th class="sortable" data-sort="property_name">Property</th><th class="sortable" data-sort="host_name">Host</th>
+    <th class="sortable" data-sort="neighbourhood">Ward</th><th class="sortable" data-sort="room_type">Room type</th><th class="sortable" data-sort="property_type">Property type</th>
+    <th class="sortable num" data-sort="price">Price</th><th class="sortable" data-sort="price_category">Category</th><th class="sortable num" data-sort="minimum_nights">Min nights</th>
+    <th class="sortable num" data-sort="number_of_reviews">Reviews</th><th class="sortable num" data-sort="availability_365">Available</th></tr></thead><tbody></tbody></table></div>
+  <div id="list-empty" class="empty" hidden><i data-lucide="search-x"></i><h3>No listings found</h3><p>Change the search text or filters.</p></div>
+  <div class="pager" id="pager"></div>
+</div>
+{% endblock %}

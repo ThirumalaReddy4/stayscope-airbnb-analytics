@@ -1,0 +1,18 @@
+<details class="filters glass neon" id="filters" open>
+  <summary><i data-lucide="sliders-horizontal"></i> Interactive filters <span class="badge" id="filter-badge" hidden>0 active</span><i class="chev" data-lucide="chevron-down"></i></summary>
+  <div class="filter-grid">
+    <div class="field"><label for="f-group">Neighbourhood group</label><select id="f-group" data-filter="neighbourhood_group"></select></div>
+    <div class="field"><label for="f-neigh">Neighbourhood (ward)</label><select id="f-neigh" data-filter="neighbourhood"></select></div>
+    <div class="field"><label for="f-room">Room type</label><select id="f-room" data-filter="room_type"></select></div>
+    <div class="field"><label for="f-prop">Property type</label><select id="f-prop" data-filter="property_type"></select></div>
+    <div class="field"><label>Price per night (USD)</label><div class="pair"><input type="number" min="0" placeholder="Min" id="f-pmin" data-filter="min_price" aria-label="Minimum price"><input type="number" min="0" placeholder="Max" id="f-pmax" data-filter="max_price" aria-label="Maximum price"></div></div>
+    <div class="field"><label>Availability (days / year)</label><div class="pair"><input type="number" min="0" max="365" placeholder="0" id="f-amin" data-filter="min_availability" aria-label="Minimum availability"><input type="number" min="0" max="365" placeholder="365" id="f-amax" data-filter="max_availability" aria-label="Maximum availability"></div></div>
+    <div class="field"><label for="f-rev">Minimum reviews</label><input type="number" min="0" placeholder="0" id="f-rev" data-filter="min_reviews"></div>
+  </div>
+  <div class="filter-actions">
+    <button class="btn primary sm" id="f-apply"><i data-lucide="check"></i> Apply filters</button>
+    <button class="btn sm" id="f-reset"><i data-lucide="rotate-ccw"></i> Reset filters</button>
+    <span class="filter-error" id="f-error" role="alert"></span>
+    <span class="filter-note" id="f-note"></span>
+  </div>
+</details>

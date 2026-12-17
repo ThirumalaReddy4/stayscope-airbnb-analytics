@@ -1,0 +1,13 @@
+<div class="pipeline" id="pipeline">
+  <div class="pipe-stage" id="pipe-stage">
+    <svg class="pipe-svg" id="pipe-svg" aria-hidden="true"><defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".6" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF5A5F"/></linearGradient></defs></svg>
+    {% set stages = [('database-zap','Data Collection'),('eraser','Data Cleaning'),('binary','Data Encoding'),('database','SQLite Database'),('terminal','SQL Analysis'),('server','Flask API'),('bar-chart-3','Data Visualization'),('layout-dashboard','Web Dashboard')] %}
+    {% for icon, name in stages %}
+    <div class="block" tabindex="0" role="button" data-stage="{{ loop.index0 }}" aria-label="{{ name }} stage"><div class="b-ico"><i data-lucide="{{ icon }}"></i></div><div class="b-num">0{{ loop.index }}</div><h4>{{ name }}</h4></div>
+    {% endfor %}
+  </div>
+  <div class="pipe-info glass neon" id="pipe-info" aria-live="polite">
+    <div><h4>Hover or tap a block</h4><p>Each stage of the data engineering lifecycle shows what it does and the real numbers from this project.</p></div>
+    <div class="pipe-stats"></div>
+  </div>
+</div>

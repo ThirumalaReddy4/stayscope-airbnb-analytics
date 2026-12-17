@@ -1,0 +1,1507 @@
+{
+ "summary": {
+  "avg_availability": 261.6,
+  "avg_price": 162.47,
+  "avg_rating": 4.73,
+  "empty": false,
+  "highest_is_outlier": true,
+  "highest_price": 11680.0,
+  "hosts": 184,
+  "lowest_price": 29.8,
+  "median_price": 144.0,
+  "neighbourhoods": 15,
+  "price_outliers": 20,
+  "total_listings": 467,
+  "total_reviews": 29331
+ },
+ "rooms": {
+  "empty": false,
+  "property_types": [
+   {
+    "avg_availability": 266.5,
+    "avg_price": 167.05,
+    "listings": 252,
+    "property_type": "Entire rental unit",
+    "share_percent": 54.0
+   },
+   {
+    "avg_availability": 218.9,
+    "avg_price": 79.94,
+    "listings": 75,
+    "property_type": "Private room in home",
+    "share_percent": 16.1
+   },
+   {
+    "avg_availability": 263.5,
+    "avg_price": 285.63,
+    "listings": 59,
+    "property_type": "Entire home",
+    "share_percent": 12.6
+   },
+   {
+    "avg_availability": 292.5,
+    "avg_price": 74.14,
+    "listings": 37,
+    "property_type": "Private room in rental unit",
+    "share_percent": 7.9
+   },
+   {
+    "avg_availability": 349.4,
+    "avg_price": 198.5,
+    "listings": 10,
+    "property_type": "Room in hotel",
+    "share_percent": 2.1
+   },
+   {
+    "avg_availability": 259.3,
+    "avg_price": 196.51,
+    "listings": 6,
+    "property_type": "Entire townhouse",
+    "share_percent": 1.3
+   },
+   {
+    "avg_availability": 348.8,
+    "avg_price": 160.7,
+    "listings": 5,
+    "property_type": "Private room in bed and breakfast",
+    "share_percent": 1.1
+   },
+   {
+    "avg_availability": 268.0,
+    "avg_price": 198.22,
+    "listings": 4,
+    "property_type": "Entire condo",
+    "share_percent": 0.9
+   },
+   {
+    "avg_availability": 275.3,
+    "avg_price": 80.59,
+    "listings": 3,
+    "property_type": "Private room in guest suite",
+    "share_percent": 0.6
+   },
+   {
+    "avg_availability": 74.3,
+    "avg_price": 196.0,
+    "listings": 3,
+    "property_type": "Entire guest suite",
+    "share_percent": 0.6
+   },
+   {
+    "avg_availability": 338.0,
+    "avg_price": 103.0,
+    "listings": 2,
+    "property_type": "Private room in townhouse",
+    "share_percent": 0.4
+   },
+   {
+    "avg_availability": 278.0,
+    "avg_price": 224.97,
+    "listings": 2,
+    "property_type": "Entire vacation home",
+    "share_percent": 0.4
+   },
+   {
+    "avg_availability": 204.5,
+    "avg_price": 194.0,
+    "listings": 2,
+    "property_type": "Entire loft",
+    "share_percent": 0.4
+   },
+   {
+    "avg_availability": 67.0,
+    "avg_price": 389.03,
+    "listings": 1,
+    "property_type": "Shared room in bed and breakfast",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 211.0,
+    "avg_price": 106.0,
+    "listings": 1,
+    "property_type": "Room in aparthotel",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 85.0,
+    "avg_price": 29.8,
+    "listings": 1,
+    "property_type": "Private room in villa",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 269.0,
+    "avg_price": 35.17,
+    "listings": 1,
+    "property_type": "Private room in guesthouse",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 348.0,
+    "avg_price": 262.0,
+    "listings": 1,
+    "property_type": "Entire place",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 340.0,
+    "avg_price": 381.0,
+    "listings": 1,
+    "property_type": "Entire guesthouse",
+    "share_percent": 0.2
+   },
+   {
+    "avg_availability": 344.0,
+    "avg_price": 351.0,
+    "listings": 1,
+    "property_type": "Entire cottage",
+    "share_percent": 0.2
+   }
+  ],
+  "room_types": [
+   {
+    "avg_availability": 264.4,
+    "avg_price": 191.11,
+    "avg_reviews": 67.8,
+    "listings": 332,
+    "max_price": 11680.0,
+    "min_price": 61.37,
+    "room_type": "Entire home/apt",
+    "share_percent": 71.1
+   },
+   {
+    "avg_availability": 256.2,
+    "avg_price": 89.85,
+    "avg_reviews": 50.9,
+    "listings": 134,
+    "max_price": 275.0,
+    "min_price": 29.8,
+    "room_type": "Private room",
+    "share_percent": 28.7
+   },
+   {
+    "avg_availability": 67.0,
+    "avg_price": 389.03,
+    "avg_reviews": 10.0,
+    "listings": 1,
+    "max_price": 840.0,
+    "min_price": 840.0,
+    "room_type": "Shared room",
+    "share_percent": 0.2
+   }
+  ],
+  "total": 467
+ },
+ "neigh": {
+  "empty": false,
+  "most_affordable": [
+   {
+    "avg_availability": 341.0,
+    "avg_price": 101.54,
+    "lat": 42.67597,
+    "listings": 38,
+    "lon": -73.78214,
+    "max_price": 214.67,
+    "min_price": 49.0,
+    "neighbourhood": "Eleventh Ward"
+   },
+   {
+    "avg_availability": 300.8,
+    "avg_price": 126.48,
+    "lat": 42.67169,
+    "listings": 12,
+    "lon": -73.77401,
+    "max_price": 297.0,
+    "min_price": 53.0,
+    "neighbourhood": "Fifth Ward"
+   },
+   {
+    "avg_availability": 203.5,
+    "avg_price": 138.69,
+    "lat": 42.6692,
+    "listings": 43,
+    "lon": -73.79223,
+    "max_price": 990.0,
+    "min_price": 35.17,
+    "neighbourhood": "Thirteenth Ward"
+   },
+   {
+    "avg_availability": 272.6,
+    "avg_price": 143.13,
+    "lat": 42.66158,
+    "listings": 49,
+    "lon": -73.78469,
+    "max_price": 818.0,
+    "min_price": 36.65,
+    "neighbourhood": "Tenth Ward"
+   },
+   {
+    "avg_availability": 256.3,
+    "avg_price": 150.08,
+    "lat": 42.65527,
+    "listings": 44,
+    "lon": -73.78581,
+    "max_price": 840.0,
+    "min_price": 29.8,
+    "neighbourhood": "Ninth Ward"
+   }
+  ],
+  "most_expensive": [
+   {
+    "avg_availability": 227.1,
+    "avg_price": 252.0,
+    "lat": 42.64724,
+    "listings": 11,
+    "lon": -73.79796,
+    "max_price": 373.0,
+    "min_price": 75.0,
+    "neighbourhood": "Eighth Ward"
+   },
+   {
+    "avg_availability": 297.7,
+    "avg_price": 247.22,
+    "lat": 42.67364,
+    "listings": 17,
+    "lon": -73.82273,
+    "max_price": 851.0,
+    "min_price": 55.0,
+    "neighbourhood": "Fifteenth Ward"
+   },
+   {
+    "avg_availability": 179.9,
+    "avg_price": 216.07,
+    "lat": 42.66602,
+    "listings": 15,
+    "lon": -73.74552,
+    "max_price": 11680.0,
+    "min_price": 67.5,
+    "neighbourhood": "Fourth Ward"
+   },
+   {
+    "avg_availability": 295.5,
+    "avg_price": 205.65,
+    "lat": 42.63722,
+    "listings": 10,
+    "lon": -73.77301,
+    "max_price": 549.0,
+    "min_price": 72.0,
+    "neighbourhood": "First Ward"
+   },
+   {
+    "avg_availability": 252.3,
+    "avg_price": 195.26,
+    "lat": 42.64527,
+    "listings": 42,
+    "lon": -73.7565,
+    "max_price": 1110.0,
+    "min_price": 45.0,
+    "neighbourhood": "Second Ward"
+   }
+  ],
+  "neighbourhoods": [
+   {
+    "avg_availability": 266.8,
+    "avg_price": 164.25,
+    "lat": 42.65404,
+    "listings": 109,
+    "lon": -73.76694,
+    "max_price": 11680.0,
+    "min_price": 54.55,
+    "neighbourhood": "Sixth Ward"
+   },
+   {
+    "avg_availability": 272.6,
+    "avg_price": 143.13,
+    "lat": 42.66158,
+    "listings": 49,
+    "lon": -73.78469,
+    "max_price": 818.0,
+    "min_price": 36.65,
+    "neighbourhood": "Tenth Ward"
+   },
+   {
+    "avg_availability": 256.3,
+    "avg_price": 150.08,
+    "lat": 42.65527,
+    "listings": 44,
+    "lon": -73.78581,
+    "max_price": 840.0,
+    "min_price": 29.8,
+    "neighbourhood": "Ninth Ward"
+   },
+   {
+    "avg_availability": 203.5,
+    "avg_price": 138.69,
+    "lat": 42.6692,
+    "listings": 43,
+    "lon": -73.79223,
+    "max_price": 990.0,
+    "min_price": 35.17,
+    "neighbourhood": "Thirteenth Ward"
+   },
+   {
+    "avg_availability": 252.3,
+    "avg_price": 195.26,
+    "lat": 42.64527,
+    "listings": 42,
+    "lon": -73.7565,
+    "max_price": 1110.0,
+    "min_price": 45.0,
+    "neighbourhood": "Second Ward"
+   },
+   {
+    "avg_availability": 341.0,
+    "avg_price": 101.54,
+    "lat": 42.67597,
+    "listings": 38,
+    "lon": -73.78214,
+    "max_price": 214.67,
+    "min_price": 49.0,
+    "neighbourhood": "Eleventh Ward"
+   },
+   {
+    "avg_availability": 248.2,
+    "avg_price": 154.89,
+    "lat": 42.66462,
+    "listings": 33,
+    "lon": -73.80288,
+    "max_price": 1290.0,
+    "min_price": 35.67,
+    "neighbourhood": "Fourteenth Ward"
+   },
+   {
+    "avg_availability": 249.4,
+    "avg_price": 150.67,
+    "lat": 42.65775,
+    "listings": 28,
+    "lon": -73.75727,
+    "max_price": 455.55,
+    "min_price": 49.14,
+    "neighbourhood": "Third Ward"
+   },
+   {
+    "avg_availability": 297.7,
+    "avg_price": 247.22,
+    "lat": 42.67364,
+    "listings": 17,
+    "lon": -73.82273,
+    "max_price": 851.0,
+    "min_price": 55.0,
+    "neighbourhood": "Fifteenth Ward"
+   },
+   {
+    "avg_availability": 179.9,
+    "avg_price": 216.07,
+    "lat": 42.66602,
+    "listings": 15,
+    "lon": -73.74552,
+    "max_price": 11680.0,
+    "min_price": 67.5,
+    "neighbourhood": "Fourth Ward"
+   },
+   {
+    "avg_availability": 266.5,
+    "avg_price": 194.12,
+    "lat": 42.64717,
+    "listings": 14,
+    "lon": -73.77258,
+    "max_price": 437.05,
+    "min_price": 68.0,
+    "neighbourhood": "Seventh Ward"
+   },
+   {
+    "avg_availability": 300.8,
+    "avg_price": 126.48,
+    "lat": 42.67169,
+    "listings": 12,
+    "lon": -73.77401,
+    "max_price": 297.0,
+    "min_price": 53.0,
+    "neighbourhood": "Fifth Ward"
+   },
+   {
+    "avg_availability": 227.1,
+    "avg_price": 252.0,
+    "lat": 42.64724,
+    "listings": 11,
+    "lon": -73.79796,
+    "max_price": 373.0,
+    "min_price": 75.0,
+    "neighbourhood": "Eighth Ward"
+   },
+   {
+    "avg_availability": 295.5,
+    "avg_price": 205.65,
+    "lat": 42.63722,
+    "listings": 10,
+    "lon": -73.77301,
+    "max_price": 549.0,
+    "min_price": 72.0,
+    "neighbourhood": "First Ward"
+   },
+   {
+    "avg_availability": 210.0,
+    "avg_price": 247.5,
+    "lat": 42.67332,
+    "listings": 2,
+    "lon": -73.7888,
+    "max_price": 341.0,
+    "min_price": 154.0,
+    "neighbourhood": "Twelfth Ward"
+   }
+  ],
+  "note": "Rankings use wards with at least 5 listings."
+ },
+ "pre": {
+  "cleaned_columns": 41,
+  "cleaned_records": 467,
+  "cleaned_sample": [
+   {
+    "accommodates": 4,
+    "availability_365": 169,
+    "bedrooms": 2,
+    "host_id": "4621559",
+    "host_name": "Kenneth",
+    "latitude": 42.65789,
+    "listing_id": "2992450",
+    "longitude": -73.7537,
+    "minimum_nights": 28,
+    "neighbourhood": "Third Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 9,
+    "price": 65.73,
+    "property_name": "Luxury 2 bedroom apartment",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 3.56,
+    "reviews_per_month": 0.06,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 3,
+    "availability_365": 342,
+    "bedrooms": 1,
+    "host_id": "19648678",
+    "host_name": "Ming",
+    "latitude": 42.65222,
+    "listing_id": "3820211",
+    "longitude": -73.76724,
+    "minimum_nights": 1,
+    "neighbourhood": "Sixth Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 320,
+    "price": 171.0,
+    "property_name": "Restored Precinct in Center Sq. w/Parking",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 4.75,
+    "reviews_per_month": 2.17,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 2,
+    "availability_365": 337,
+    "bedrooms": 1,
+    "host_id": "19648678",
+    "host_name": "Ming",
+    "latitude": 42.65222,
+    "listing_id": "6623339",
+    "longitude": -73.76724,
+    "minimum_nights": 1,
+    "neighbourhood": "Sixth Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 344,
+    "price": 242.0,
+    "property_name": "Center Sq. Loft in Converted Precinct w/ Parking",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 4.74,
+    "reviews_per_month": 2.5,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 2,
+    "availability_365": 250,
+    "bedrooms": 1,
+    "host_id": "29288920",
+    "host_name": "Gregg",
+    "latitude": 42.64734,
+    "listing_id": "9501054",
+    "longitude": -73.75851,
+    "minimum_nights": 1,
+    "neighbourhood": "Second Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 479,
+    "price": 79.0,
+    "property_name": "Spacious suite with full bath by Capital Center",
+    "property_type": "Private room in rental unit",
+    "review_scores_rating": 4.59,
+    "reviews_per_month": 3.7,
+    "room_type": "Private room"
+   },
+   {
+    "accommodates": 1,
+    "availability_365": 142,
+    "bedrooms": 1,
+    "host_id": "5691268",
+    "host_name": "Elizabeth",
+    "latitude": 42.66078,
+    "listing_id": "10768745",
+    "longitude": -73.80553,
+    "minimum_nights": 1,
+    "neighbourhood": "Fourteenth Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 941,
+    "price": 50.0,
+    "property_name": "Alb hospital area studio bath wifi. (Red)",
+    "property_type": "Private room in guest suite",
+    "review_scores_rating": 4.84,
+    "reviews_per_month": 7.28,
+    "room_type": "Private room"
+   },
+   {
+    "accommodates": 10,
+    "availability_365": 348,
+    "bedrooms": 3,
+    "host_id": "4259750",
+    "host_name": "Peter",
+    "latitude": 42.67567,
+    "listing_id": "11253948",
+    "longitude": -73.82438,
+    "minimum_nights": 1,
+    "neighbourhood": "Fifteenth Ward",
+    "neighbourhood_group": "Not provided",
+    "number_of_reviews": 239,
+    "price": 262.0,
+    "property_name": "/Fire Place Bungalow\\ 1917 SUNY Eagle 6Beds 2Baths",
+    "property_type": "Entire place",
+    "review_scores_rating": 4.97,
+    "reviews_per_month": 1.91,
+    "room_type": "Entire home/apt"
+   }
+  ],
+  "columns_kept": 18,
+  "currency_cells_cleaned": 467,
+  "database_rows": 467,
+  "database_stats": {
+   "hosts": 184,
+   "ptypes": 20,
+   "wards": 15
+  },
+  "duplicates_removed": 0,
+  "encoded_columns": [
+   "rt_entire_home_apt",
+   "rt_private_room",
+   "rt_shared_room",
+   "pg_entire_home",
+   "pg_entire_rental_unit",
+   "pg_other",
+   "pg_private_room_in_home",
+   "pg_private_room_in_rental_unit",
+   "pg_room_in_hotel",
+   "pc_budget",
+   "pc_luxury",
+   "pc_premium",
+   "pc_standard",
+   "ac_high_251_365",
+   "ac_low_0_90",
+   "ac_medium_91_250"
+  ],
+  "encoding_method": "One-hot encoding (pandas.get_dummies) on room_type, property_group, price_category, availability_category",
+  "inconsistent_fixed": 539,
+  "invalid_availability": 0,
+  "limitations": [
+   "The source file has no neighbourhood_group values, so every listing is labelled 'Not provided'. Analysis uses the 15 city wards (neighbourhood) instead.",
+   "The dataset has 500 listings from a single city, so results describe that city only.",
+   "Prices are the nightly prices shown at scrape time (2026-09-16) and may differ from real booking prices."
+  ],
+  "minimum_nights_outliers": 85,
+  "missing_after": {
+   "minimum_nights": 0,
+   "neighbourhood_group": 0,
+   "price": 0,
+   "review_scores_rating": 46,
+   "reviews_per_month": 0
+  },
+  "missing_before": {
+   "minimum_nights": 1,
+   "neighbourhood_group": 500,
+   "price": 33,
+   "review_scores_rating": 51,
+   "reviews_per_month": 51
+  },
+  "missing_by_column": {
+   "host_name": 0,
+   "minimum_nights": 1,
+   "neighbourhood_group": 467,
+   "property_name": 0,
+   "reviews_per_month": 46
+  },
+  "missing_values_handled": 514,
+  "neighbourhood_group_all_missing_in_source": true,
+  "nights_iqr": {
+   "iqr": 2.0,
+   "lower_fence": -2.0,
+   "q1": 1.0,
+   "q3": 3.0,
+   "upper_fence": 6.0
+  },
+  "outliers_handled": 105,
+  "price_category_thresholds": {
+   "p25": 89.19,
+   "p50": 144.0,
+   "p75": 209.125
+  },
+  "price_iqr": {
+   "iqr": 119.935,
+   "lower_fence": -90.7125,
+   "q1": 89.19,
+   "q3": 209.125,
+   "upper_fence": 389.0275
+  },
+  "price_outliers": 20,
+  "price_rows_removed": 33,
+  "raw_columns": 90,
+  "raw_records": 500,
+  "raw_sample": [
+   {
+    "accommodates": 4,
+    "availability_365": 169,
+    "bedrooms": 2,
+    "host_id": "4621559",
+    "host_name": "Kenneth",
+    "latitude": 42.65789,
+    "listing_id": "2992450",
+    "longitude": -73.7537,
+    "minimum_nights": 28.0,
+    "neighbourhood": "THIRD WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 9,
+    "price": "$65.73",
+    "property_name": "Luxury 2 bedroom apartment",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 3.56,
+    "reviews_per_month": 0.06,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 3,
+    "availability_365": 342,
+    "bedrooms": 1,
+    "host_id": "19648678",
+    "host_name": "Ming",
+    "latitude": 42.65222,
+    "listing_id": "3820211",
+    "longitude": -73.76724,
+    "minimum_nights": 1.0,
+    "neighbourhood": "SIXTH WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 320,
+    "price": "$171.00",
+    "property_name": "Restored Precinct in Center Sq. w/Parking",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 4.75,
+    "reviews_per_month": 2.17,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 2,
+    "availability_365": 337,
+    "bedrooms": 1,
+    "host_id": "19648678",
+    "host_name": "Ming",
+    "latitude": 42.65222,
+    "listing_id": "6623339",
+    "longitude": -73.76724,
+    "minimum_nights": 1.0,
+    "neighbourhood": "SIXTH WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 344,
+    "price": "$242.00",
+    "property_name": "Center Sq. Loft in Converted Precinct w/ Parking",
+    "property_type": "Entire rental unit",
+    "review_scores_rating": 4.74,
+    "reviews_per_month": 2.5,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "accommodates": 2,
+    "availability_365": 250,
+    "bedrooms": 1,
+    "host_id": "29288920",
+    "host_name": "Gregg",
+    "latitude": 42.64734,
+    "listing_id": "9501054",
+    "longitude": -73.75851,
+    "minimum_nights": 1.0,
+    "neighbourhood": "SECOND WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 479,
+    "price": "$79.00",
+    "property_name": "Spacious suite with full bath by Capital  Center",
+    "property_type": "Private room in rental unit",
+    "review_scores_rating": 4.59,
+    "reviews_per_month": 3.7,
+    "room_type": "Private room"
+   },
+   {
+    "accommodates": 1,
+    "availability_365": 142,
+    "bedrooms": 1,
+    "host_id": "5691268",
+    "host_name": "Elizabeth",
+    "latitude": 42.66078,
+    "listing_id": "10768745",
+    "longitude": -73.80553,
+    "minimum_nights": 1.0,
+    "neighbourhood": "FOURTEENTH WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 941,
+    "price": "$50.00",
+    "property_name": "Alb hospital area studio bath wifi. (Red)",
+    "property_type": "Private room in guest suite",
+    "review_scores_rating": 4.84,
+    "reviews_per_month": 7.28,
+    "room_type": "Private room"
+   },
+   {
+    "accommodates": 10,
+    "availability_365": 348,
+    "bedrooms": 3,
+    "host_id": "4259750",
+    "host_name": "Peter",
+    "latitude": 42.67567,
+    "listing_id": "11253948",
+    "longitude": -73.82438,
+    "minimum_nights": 1.0,
+    "neighbourhood": "FIFTEENTH WARD",
+    "neighbourhood_group": null,
+    "number_of_reviews": 239,
+    "price": "$262.00",
+    "property_name": "/Fire Place Bungalow\\ 1917 SUNY Eagle 6Beds 2Baths",
+    "property_type": "Entire place",
+    "review_scores_rating": 4.97,
+    "reviews_per_month": 1.91,
+    "room_type": "Entire home/apt"
+   }
+  ],
+  "steps": [
+   {
+    "action": "Loaded the raw CSV (500 rows, 90 columns) and kept the 18 columns needed for the analysis.",
+    "reason": "The other columns (URLs, long descriptions, host text, scraping metadata) do not help price, location or availability analysis.",
+    "result": "18 columns kept",
+    "step": "Load and select columns"
+   },
+   {
+    "action": "Dropped fully identical rows and repeated listing IDs.",
+    "reason": "A listing counted twice would inflate counts and distort averages.",
+    "result": "0 duplicate records removed",
+    "step": "Remove duplicates"
+   },
+   {
+    "action": "Trimmed extra spaces, removed invisible Unicode marks around some host names, and converted ALL-CAPS ward names and host names to Title Case.",
+    "reason": "'SIXTH WARD' and 'Sixth Ward' would be treated as two different groups in filters and GROUP BY queries.",
+    "result": "539 text values standardised",
+    "step": "Correct inconsistent text"
+   },
+   {
+    "action": "Removed '$' and ',' symbols from 467 price values and converted the column to numbers. Listings with no valid price were removed.",
+    "reason": "Price is the main variable of the project. A missing price cannot be estimated honestly, so those rows are excluded instead of filled with a guess.",
+    "result": "33 listings without a valid price removed (0 were zero or negative)",
+    "step": "Clean price column"
+   },
+   {
+    "action": "minimum_nights -> median; reviews_per_month -> 0 when the listing has no reviews; neighbourhood_group -> 'Not provided'; review_scores_rating is left empty (NULL).",
+    "reason": "A listing with zero reviews genuinely has zero reviews per month. A rating of 0 would be wrong for an unrated listing, so NULL is kept and ignored by averages. The source file has no neighbourhood group at all, so it is labelled honestly instead of invented.",
+    "result": "514 values filled; 46 ratings kept as NULL",
+    "step": "Handle missing values"
+   },
+   {
+    "action": "Checked availability_365 is within 0-365, latitude/longitude are valid, and converted IDs and counts to integers.",
+    "reason": "Wrong data types break sorting and maths; impossible availability or coordinates would give wrong charts and maps.",
+    "result": "0 invalid availability values, 0 invalid coordinates found",
+    "step": "Validate ranges and convert data types"
+   },
+   {
+    "action": "Price fences: Q1=89.19, Q3=209.12, IQR=119.94, upper fence=389.03. Listings above the fence are flagged (is_price_outlier) and a capped copy (price_capped) is created. The same rule is applied to minimum_nights.",
+    "reason": "Expensive listings can be real, so they are NOT deleted. The original price is kept for KPIs and the listing table; the capped price is used where one extreme value would distort a histogram, average or correlation.",
+    "result": "20 price outliers and 85 minimum-night outliers flagged and capped, 0 deleted",
+    "step": "Detect and handle outliers (IQR method)"
+   },
+   {
+    "action": "Added price_category (quartiles of price), availability_category (0-90, 91-250, 251-365 days), price_per_guest and property_group (types with fewer than 10 listings become 'Other').",
+    "reason": "Categories make it easy to compare affordable and expensive listings and to filter; grouping rare property types keeps encoding and charts readable.",
+    "result": "4 new analysis columns",
+    "step": "Create derived features"
+   },
+   {
+    "action": "Created 16 binary columns from room_type, property_group, price_category and availability_category.",
+    "reason": "Machine-learning style analysis needs numbers, not text. The original text columns are kept, because the website filters need readable labels.",
+    "result": "16 encoded columns",
+    "step": "One-hot encoding"
+   }
+  ]
+ },
+ "avail": {
+  "by_category": [
+   {
+    "availability_category": "Low (0-90)",
+    "avg_price": 154.4,
+    "listings": 62
+   },
+   {
+    "availability_category": "Medium (91-250)",
+    "avg_price": 166.37,
+    "listings": 101
+   },
+   {
+    "availability_category": "High (251-365)",
+    "avg_price": 162.83,
+    "listings": 304
+   }
+  ],
+  "by_room_type": [
+   {
+    "avg_days": 264.4,
+    "listings": 332,
+    "max_days": 365,
+    "min_days": 0,
+    "room_type": "Entire home/apt"
+   },
+   {
+    "avg_days": 256.2,
+    "listings": 134,
+    "max_days": 365,
+    "min_days": 15,
+    "room_type": "Private room"
+   },
+   {
+    "avg_days": 67.0,
+    "listings": 1,
+    "max_days": 67,
+    "min_days": 67,
+    "room_type": "Shared room"
+   }
+  ]
+ },
+ "price": {
+  "affordable": [
+   {
+    "listing_id": "1015385216942267174",
+    "neighbourhood": "Ninth Ward",
+    "number_of_reviews": 0,
+    "price": 29.8,
+    "property_name": "\u7ebd\u7ea6\u5dde\u9996\u5e9c\u7684\u6e29\u99a8\u5c0f\u5c4b",
+    "room_type": "Private room"
+   },
+   {
+    "listing_id": "1141525488442370659",
+    "neighbourhood": "Thirteenth Ward",
+    "number_of_reviews": 2,
+    "price": 35.17,
+    "property_name": "North Allen",
+    "room_type": "Private room"
+   },
+   {
+    "listing_id": "1396921235971014566",
+    "neighbourhood": "Fourteenth Ward",
+    "number_of_reviews": 3,
+    "price": 35.67,
+    "property_name": "New Bedroom Centrally Located!",
+    "room_type": "Private room"
+   },
+   {
+    "listing_id": "1224184445857718550",
+    "neighbourhood": "Thirteenth Ward",
+    "number_of_reviews": 5,
+    "price": 36.03,
+    "property_name": "White Cozy Room",
+    "room_type": "Private room"
+   },
+   {
+    "listing_id": "1666864619234503961",
+    "neighbourhood": "Tenth Ward",
+    "number_of_reviews": 0,
+    "price": 36.65,
+    "property_name": "Room in Albany, close to Albany Medical Center",
+    "room_type": "Private room"
+   }
+  ],
+  "categories": [
+   {
+    "highest": 89.0,
+    "listings": 117,
+    "lowest": 29.8,
+    "price_category": "Budget"
+   },
+   {
+    "highest": 144.0,
+    "listings": 117,
+    "lowest": 89.38,
+    "price_category": "Standard"
+   },
+   {
+    "highest": 209.0,
+    "listings": 116,
+    "lowest": 145.0,
+    "price_category": "Premium"
+   },
+   {
+    "highest": 11680.0,
+    "listings": 117,
+    "lowest": 209.25,
+    "price_category": "Luxury"
+   }
+  ],
+  "expensive": [
+   {
+    "listing_id": "1511573692636646423",
+    "neighbourhood": "Sixth Ward",
+    "number_of_reviews": 0,
+    "price": 11680.0,
+    "property_name": "Very Comfortable Studio Downtown",
+    "room_type": "Entire home/apt"
+   },
+   {
+    "listing_id": "1511560319275262460",
+    "neighbourhood": "Sixth Ward",
+    "number_of_reviews": 2,
+    "price": 11680.0,
+    "property_name": "Spacious Studio | Downtown",
+    "room_type": "Entire home/apt"
+   },
+   {
+    "listing_id": "1511475748634247539",
+    "neighbourhood": "Sixth Ward",
+    "number_of_reviews": 0,
+    "price": 11680.0,
+    "property_name": "Spacious Downtown 1BR Cozy Apartment!",
+    "room_type": "Entire home/apt"
+   },
+   {
+    "listing_id": "1511463115578002586",
+    "neighbourhood": "Fourth Ward",
+    "number_of_reviews": 1,
+    "price": 11680.0,
+    "property_name": "Large 1 bedroom downtown!",
+    "room_type": "Entire home/apt"
+   },
+   {
+    "listing_id": "1511453437878117120",
+    "neighbourhood": "Sixth Ward",
+    "number_of_reviews": 0,
+    "price": 11680.0,
+    "property_name": "Large Studio Downtown with Pool Table",
+    "room_type": "Entire home/apt"
+   }
+  ],
+  "histogram": [
+   {
+    "count": 17,
+    "from": 29.8,
+    "to": 47.7615
+   },
+   {
+    "count": 36,
+    "from": 47.7615,
+    "to": 65.723
+   },
+   {
+    "count": 45,
+    "from": 65.723,
+    "to": 83.6845
+   },
+   {
+    "count": 45,
+    "from": 83.6845,
+    "to": 101.646
+   },
+   {
+    "count": 44,
+    "from": 101.646,
+    "to": 119.6075
+   },
+   {
+    "count": 34,
+    "from": 119.6075,
+    "to": 137.569
+   },
+   {
+    "count": 37,
+    "from": 137.569,
+    "to": 155.5305
+   },
+   {
+    "count": 36,
+    "from": 155.5305,
+    "to": 173.492
+   },
+   {
+    "count": 32,
+    "from": 173.492,
+    "to": 191.4535
+   },
+   {
+    "count": 26,
+    "from": 191.4535,
+    "to": 209.415
+   },
+   {
+    "count": 26,
+    "from": 209.415,
+    "to": 227.3765
+   },
+   {
+    "count": 13,
+    "from": 227.3765,
+    "to": 245.338
+   },
+   {
+    "count": 5,
+    "from": 245.338,
+    "to": 263.2995
+   },
+   {
+    "count": 10,
+    "from": 263.2995,
+    "to": 281.261
+   },
+   {
+    "count": 11,
+    "from": 281.261,
+    "to": 299.2225
+   },
+   {
+    "count": 7,
+    "from": 299.2225,
+    "to": 317.184
+   },
+   {
+    "count": 2,
+    "from": 317.184,
+    "to": 335.1455
+   },
+   {
+    "count": 13,
+    "from": 335.1455,
+    "to": 353.107
+   },
+   {
+    "count": 3,
+    "from": 353.107,
+    "to": 371.0685
+   },
+   {
+    "count": 25,
+    "from": 371.0685,
+    "to": 389.03
+   }
+  ],
+  "stats": {
+   "count": 467,
+   "mean": 162.474946,
+   "median": 144.0,
+   "q1": 89.19,
+   "q3": 209.125,
+   "std": 91.926665
+  }
+ },
+ "q3": {
+  "columns": [
+   "room_type",
+   "listings",
+   "avg_price"
+  ],
+  "concepts": "SELECT, GROUP BY, AVG, COUNT, ORDER BY",
+  "execution_ms": 0.202,
+  "explain": "Groups listings by room type and compares the average nightly price.",
+  "id": "q3",
+  "insight": "Shared room has the highest average price ($389.03) (only a handful of listings, so treat it with care), while Private room has the lowest ($89.85).",
+  "param": null,
+  "params": {},
+  "row_count": 3,
+  "rows": [
+   [
+    "Shared room",
+    1,
+    389.03
+   ],
+   [
+    "Entire home/apt",
+    332,
+    191.11
+   ],
+   [
+    "Private room",
+    134,
+    89.85
+   ]
+  ],
+  "sql": "SELECT room_type,\n       COUNT(*)                        AS listings,\n       ROUND(AVG(price_capped), 2)     AS avg_price\nFROM listings\nGROUP BY room_type\nORDER BY avg_price DESC;",
+  "title": "Average price by room type"
+ },
+ "q5": {
+  "columns": [
+   "neighbourhood",
+   "listings",
+   "avg_price"
+  ],
+  "concepts": "SELECT, GROUP BY, HAVING, AVG, ORDER BY, LIMIT",
+  "execution_ms": 0.227,
+  "explain": "Ranks wards by average price. HAVING keeps only wards with at least 5 listings so one listing cannot decide the ranking.",
+  "id": "q5",
+  "insight": "Eighth Ward is the most expensive ward with an average of $252.00 per night, based on 11 listings.",
+  "param": null,
+  "params": {},
+  "row_count": 5,
+  "rows": [
+   [
+    "Eighth Ward",
+    11,
+    252.0
+   ],
+   [
+    "Fifteenth Ward",
+    17,
+    247.22
+   ],
+   [
+    "Fourth Ward",
+    15,
+    216.07
+   ],
+   [
+    "First Ward",
+    10,
+    205.65
+   ],
+   [
+    "Second Ward",
+    42,
+    195.26
+   ]
+  ],
+  "sql": "SELECT neighbourhood,\n       COUNT(*)                    AS listings,\n       ROUND(AVG(price_capped), 2) AS avg_price\nFROM listings\nGROUP BY neighbourhood\nHAVING COUNT(*) >= 5\nORDER BY avg_price DESC\nLIMIT 5;",
+  "title": "Top five most expensive neighbourhoods"
+ },
+ "q6": {
+  "columns": [
+   "neighbourhood",
+   "listings",
+   "avg_price"
+  ],
+  "concepts": "SELECT, GROUP BY, HAVING, AVG, ORDER BY, LIMIT",
+  "execution_ms": 0.218,
+  "explain": "Same as the previous query but sorted ascending to find the cheapest wards.",
+  "id": "q6",
+  "insight": "Eleventh Ward is the most affordable ward with an average of $101.54 per night, based on 38 listings.",
+  "param": null,
+  "params": {},
+  "row_count": 5,
+  "rows": [
+   [
+    "Eleventh Ward",
+    38,
+    101.54
+   ],
+   [
+    "Fifth Ward",
+    12,
+    126.48
+   ],
+   [
+    "Thirteenth Ward",
+    43,
+    138.69
+   ],
+   [
+    "Tenth Ward",
+    49,
+    143.13
+   ],
+   [
+    "Ninth Ward",
+    44,
+    150.08
+   ]
+  ],
+  "sql": "SELECT neighbourhood,\n       COUNT(*)                    AS listings,\n       ROUND(AVG(price_capped), 2) AS avg_price\nFROM listings\nGROUP BY neighbourhood\nHAVING COUNT(*) >= 5\nORDER BY avg_price ASC\nLIMIT 5;",
+  "title": "Top five most affordable neighbourhoods"
+ },
+ "q8": {
+  "columns": [
+   "property_name",
+   "neighbourhood",
+   "room_type",
+   "price",
+   "number_of_reviews"
+  ],
+  "concepts": "SELECT, ORDER BY, LIMIT",
+  "execution_ms": 0.14,
+  "explain": "Lists the ten listings with the highest number of reviews, a sign of popularity.",
+  "id": "q8",
+  "insight": "'Quiet and Pretty in the Heart of Center Square' in Sixth Ward is the most reviewed listing with 1006 reviews at $115.00 per night.",
+  "param": null,
+  "params": {},
+  "row_count": 10,
+  "rows": [
+   [
+    "Quiet and Pretty in the Heart of Center Square",
+    "Sixth Ward",
+    "Entire home/apt",
+    115.0,
+    1006
+   ],
+   [
+    "Alb hospital area studio bath wifi. (Red)",
+    "Fourteenth Ward",
+    "Private room",
+    50.0,
+    941
+   ],
+   [
+    "Historic Loft Suite @ Downtown Albany",
+    "Second Ward",
+    "Entire home/apt",
+    181.0,
+    766
+   ],
+   [
+    "Cozy Garden 2-Bed Full Amenities @ Downtown Albany",
+    "Second Ward",
+    "Entire home/apt",
+    164.0,
+    704
+   ],
+   [
+    "On a little park in Albany pine hills. (Blue)",
+    "Fourteenth Ward",
+    "Private room",
+    80.0,
+    633
+   ],
+   [
+    "Comfy and quiet",
+    "Eighth Ward",
+    "Private room",
+    75.0,
+    507
+   ],
+   [
+    "Historic Full Amenities 2BR Apt @Downtown Albany",
+    "Second Ward",
+    "Entire home/apt",
+    268.0,
+    494
+   ],
+   [
+    "Spacious suite with full bath by Capital Center",
+    "Second Ward",
+    "Private room",
+    79.0,
+    479
+   ],
+   [
+    "Garden Apartment in Historic Center Square Home",
+    "Sixth Ward",
+    "Entire home/apt",
+    129.0,
+    421
+   ],
+   [
+    "Historic Queen Studio Across from Washington Park!",
+    "Sixth Ward",
+    "Entire home/apt",
+    205.0,
+    409
+   ]
+  ],
+  "sql": "SELECT property_name,\n       neighbourhood,\n       room_type,\n       price,\n       number_of_reviews\nFROM listings\nORDER BY number_of_reviews DESC\nLIMIT 10;",
+  "title": "Most reviewed properties"
+ },
+ "q10": {
+  "columns": [
+   "property_type",
+   "listings",
+   "avg_price"
+  ],
+  "concepts": "SELECT, GROUP BY, COUNT, AVG, ORDER BY",
+  "execution_ms": 0.214,
+  "explain": "Property type is available in this dataset, so listings can be compared by type.",
+  "id": "q10",
+  "insight": "'Entire rental unit' is the most common property type (252 listings). 20 different property types exist in the data.",
+  "param": null,
+  "params": {},
+  "row_count": 20,
+  "rows": [
+   [
+    "Entire rental unit",
+    252,
+    167.05
+   ],
+   [
+    "Private room in home",
+    75,
+    79.94
+   ],
+   [
+    "Entire home",
+    59,
+    285.63
+   ],
+   [
+    "Private room in rental unit",
+    37,
+    74.14
+   ],
+   [
+    "Room in hotel",
+    10,
+    198.5
+   ],
+   [
+    "Entire townhouse",
+    6,
+    196.51
+   ],
+   [
+    "Private room in bed and breakfast",
+    5,
+    160.7
+   ],
+   [
+    "Entire condo",
+    4,
+    198.22
+   ],
+   [
+    "Private room in guest suite",
+    3,
+    80.59
+   ],
+   [
+    "Entire guest suite",
+    3,
+    196.0
+   ],
+   [
+    "Private room in townhouse",
+    2,
+    103.0
+   ],
+   [
+    "Entire vacation home",
+    2,
+    224.97
+   ],
+   [
+    "Entire loft",
+    2,
+    194.0
+   ],
+   [
+    "Shared room in bed and breakfast",
+    1,
+    389.03
+   ],
+   [
+    "Room in aparthotel",
+    1,
+    106.0
+   ],
+   [
+    "Private room in villa",
+    1,
+    29.8
+   ],
+   [
+    "Private room in guesthouse",
+    1,
+    35.17
+   ],
+   [
+    "Entire place",
+    1,
+    262.0
+   ],
+   [
+    "Entire guesthouse",
+    1,
+    381.0
+   ],
+   [
+    "Entire cottage",
+    1,
+    351.0
+   ]
+  ],
+  "sql": "SELECT property_type,\n       COUNT(*)                    AS listings,\n       ROUND(AVG(price_capped), 2) AS avg_price\nFROM listings\nGROUP BY property_type\nORDER BY listings DESC;",
+  "title": "Number of listings by property type"
+ },
+ "q12": {
+  "columns": [
+   "host_name",
+   "listings",
+   "avg_price"
+  ],
+  "concepts": "SELECT, GROUP BY, HAVING, COUNT, AVG, ORDER BY, LIMIT",
+  "execution_ms": 0.317,
+  "explain": "Finds hosts who manage several listings, which may indicate professional hosts.",
+  "id": "q12",
+  "insight": "Premier Stay Co. manages 31 listings, the most of any host with an average price of $101.14.",
+  "param": null,
+  "params": {},
+  "row_count": 10,
+  "rows": [
+   [
+    "Premier Stay Co.",
+    31,
+    101.14
+   ],
+   [
+    "Diana",
+    16,
+    256.12
+   ],
+   [
+    "Erion",
+    16,
+    169.06
+   ],
+   [
+    "Luxe Rentals",
+    15,
+    228.23
+   ],
+   [
+    "Tom",
+    14,
+    138.03
+   ],
+   [
+    "Courtney",
+    12,
+    57.6
+   ],
+   [
+    "Earl Vanze",
+    11,
+    256.14
+   ],
+   [
+    "Argus",
+    11,
+    215.09
+   ],
+   [
+    "Elizabeth",
+    11,
+    121.43
+   ],
+   [
+    "Allen",
+    9,
+    123.15
+   ]
+  ],
+  "sql": "SELECT host_name,\n       COUNT(*)                    AS listings,\n       ROUND(AVG(price_capped), 2) AS avg_price\nFROM listings\nGROUP BY host_id\nHAVING COUNT(*) > 1\nORDER BY listings DESC, avg_price DESC\nLIMIT 10;",
+  "title": "Hosts with more than one listing"
+ }
+}

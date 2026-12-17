@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block crumb %}Command center{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">Analytics dashboard</span><h1>Command <span class="grad">Center</span></h1>
+<p>Every number and chart below is calculated live from the SQLite database and updates when you change the filters.</p></div>
+{% include "_filters.html" %}
+<div class="kpis" id="kpis" aria-live="polite">
+  {% for key, label, icon in [('total_listings','Total listings','home'),('avg_price','Average price','badge-dollar-sign'),('highest_price','Highest price','trending-up'),('lowest_price','Lowest price','trending-down'),('avg_availability','Avg availability','calendar-days'),('total_reviews','Total reviews','star')] %}
+  <div class="glass kpi tilt neon" data-kpi="{{ key }}"><div class="k-icon"><i data-lucide="{{ icon }}"></i></div><div class="k-label">{{ label }}</div><div class="k-value">–</div><div class="k-sub">&nbsp;</div></div>
+  {% endfor %}
+</div>
+<div class="section" id="empty-box" hidden><div class="glass card empty"><i data-lucide="search-x"></i><h3>No listings match these filters</h3><p>Try widening the price range or press Reset filters.</p></div></div>
+<div class="section"><h2><i data-lucide="chart-no-axes-combined"></i> Matplotlib &amp; Seaborn charts</h2>
+<div class="chart-grid" id="charts" data-charts="avg_price_room,room_pie,price_hist,top_neighbourhoods,box_room,scatter_availability,heatmap,geo_scatter"></div></div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Rooms & Properties{% endblock %}
+{% block crumb %}Room and property analysis{% endblock %}
+{% block content %}
+<div class="page-head"><span class="eyebrow">Room and property analysis</span><h1>Rooms &amp; <span class="grad">Properties</span></h1>
+<p>Compare room types and property types by number of listings, average price and availability.</p></div>
+{% include "_filters.html" %}
+<div class="grid g2">
+  <div class="glass card"><div class="card-title"><i data-lucide="bed-double"></i><h3>Room types</h3><span class="sub" id="room-total"></span></div><div class="table-wrap"><table id="room-table"><thead><tr><th>Room type</th><th class="num">Listings</th><th>Share</th><th class="num">Avg price</th><th class="num">Avg availability</th><th class="num">Avg reviews</th></tr></thead><tbody></tbody></table></div></div>
+  <div class="glass card"><div class="card-title"><i data-lucide="building"></i><h3>Property types</h3><span class="sub" id="prop-total"></span></div><div class="table-wrap" style="max-height:320px"><table id="prop-table"><thead><tr><th>Property type</th><th class="num">Listings</th><th>Share</th><th class="num">Avg price</th><th class="num">Avg availability</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+<div class="section"><h2><i data-lucide="calendar-range"></i> Availability comparison</h2><div class="grid g3" id="avail-cards"></div></div>
+<div class="section"><h2><i data-lucide="chart-no-axes-combined"></i> Room and property charts</h2>
+<div class="chart-grid" id="charts" data-charts="room_pie,avg_price_room,availability_room,property_types,box_room"></div></div>
+{% endblock %}
