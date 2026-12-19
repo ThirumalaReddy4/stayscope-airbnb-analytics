@@ -201,6 +201,7 @@ stayscope/
 
 **SQLite on Render – the ephemeral filesystem.** Render's free web services have an ephemeral disk: files written while running are lost on every restart/redeploy. StayScope is **read-only**, so this is safe: the database is rebuilt from the committed CSV during the *build command* (`preprocessing.py` → `database.py`), and `database/airbnb.db` is also committed to Git as a backup. If the file is ever missing, `ensure_database()` recreates it at start-up. Never write user data into SQLite on Render's free tier – it would disappear (use a Render Postgres database for writable data). Free services also sleep after inactivity, so the first request can take about a minute.
 
-## 12. Licences and credits
+## 12. Licences and credits ##
 
 Data: Inside Airbnb (CC BY 4.0). Land outline: Natural Earth (public domain) via `world-atlas`. Libraries stored locally: Three.js r128 (MIT), GSAP 3.12 (GreenSock standard licence), Lucide (ISC), Space Grotesk and JetBrains Mono (SIL OFL 1.1).
+_________________________________________________________________________________________________________________________
