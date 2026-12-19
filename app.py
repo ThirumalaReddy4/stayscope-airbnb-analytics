@@ -34,22 +34,22 @@ TEAM = [
     {
         "name": "Jayadeep",
         "role": "Data Collection & Preprocessing",
-        "reg": ""
+        
     },
     {
         "name": "Suhaas",
         "role": "Database & SQL Analysis",
-        "reg": ""
+        
     },
     {
         "name": "Charani Bhai",
         "role": "Frontend & Data Visualization",
-        "reg": ""
+        
     },
     {
         "name": "Thirumala Reddy",
         "role": "Backend & Deployment",
-        "reg": ""
+        
     }
 ]
 NAV = [
