@@ -30,7 +30,28 @@ app.config["JSON_SORT_KEYS"] = False
 START = time.time()
 
 # Placeholders: replace with the real team details.
-TEAM = [{"name": f"Team Member {i}", "role": "Role / Responsibility", "reg": "Register No."} for i in range(1, 5)]
+TEAM = [
+    {
+        "name": "Jayadeep",
+        "role": "Data Collection & Preprocessing",
+        "reg": ""
+    },
+    {
+        "name": "Suhaas",
+        "role": "Database & SQL Analysis",
+        "reg": ""
+    },
+    {
+        "name": "Charani Bhai",
+        "role": "Frontend & Data Visualization",
+        "reg": ""
+    },
+    {
+        "name": "Thirumala Reddy",
+        "role": "Backend & Deployment",
+        "reg": ""
+    }
+]
 NAV = [
     ("home", "/", "Home", "house"), ("dashboard", "/dashboard", "Dashboard", "layout-dashboard"),
     ("location", "/location", "Location Explorer", "map-pin"), ("rooms", "/rooms", "Rooms & Properties", "building-2"),
