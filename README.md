@@ -3,7 +3,7 @@
 Foundations of Data Engineering – mini project (10 marks)
 A full data engineering project: real Airbnb dataset → cleaning → SQLite → SQL → Flask API → Matplotlib/Seaborn charts → futuristic 3D website (Three.js, GSAP, glassmorphism).
 
-> Team: *Team Member 1, Team Member 2, Team Member 3, Team Member 4* (placeholders – replace in `app.py`, the `TEAM` list, and on the slides).
+> Team:Jayadeep,	Suhaas,	Charani Bhai,	Thirumala Reddy (placeholders – replace in `app.py`, the `TEAM` list, and on the slides).
 
 ![Home](presentation/screenshots/home.png)
 
