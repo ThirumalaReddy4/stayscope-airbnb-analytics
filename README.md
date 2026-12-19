@@ -37,7 +37,7 @@ The cleaned CSV, the database and the charts are **already included**, so step 4
 
 Run the tests: `python -m pytest -q` (see [docs/TESTING.md](docs/TESTING.md)).
 
-## 2. Dataset
+## 2.  Dataset
 
 | | |
 |---|---|
